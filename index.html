@@ -4,127 +4,194 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Water & Milk Home </title>
-    <link rel="Stylesheet" href="index.css">
+    <title>Water & Milk Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        .quality-img {
+            max-height: 550px;
+            width: 900px;
+            object-fit: contain;
+        }
+    </style>
 </head>
 
-<body>
-    <header>
-        <div class="logo">
-            <img src="logo.png" alt="logo">
-        </div>
-        <nav>
-            <a href="" class="active">Home</a>
-            <a href="">Products</a>
-            <a href="">About Us</a>
-            <a href="">Contact Us</a>
-        </nav>
-    </header>
-    <section class="hero">
-        <div class="main">
-            <p> <span>
-                    Water and Milk Subscription Service
-                </span></p>
-            <h1>Fresh Milk and Pure Water <br> Delivered to Your Doorstep.</h1>
-            <p>Get fresh milk and pure drinking water delivered to your doorstep<br> with easy and flexible subscription
-                plans.</p>
-            <a href="">Read More</a>
-        </div>
-        <div class="mainimg">
-            <img src="image.png" alt="Main Img">
-        </div>
-    </section>
-    <section>
-        <div class="story">
-            <h1>Why <strong> Choose Us</strong></h1>
-            <p>
-                Healthy Vendore aims to bring convenience to everyday life by promoting reliable
-                <br>milk and water subscription delivery services.
-            </p>
-            <div class="cards">
-                <div class="card">
-                    <i class="fas fa-truck"></i>
-                    <h2>Doorstep Delivery</h2>
-                    <p>Get fresh milk and purified water delivered directly to your home every day.</p>
-                </div>
-                <div class="card">
-                    <i class="fas fa-clock"></i>
-                    <h2>Flexible Schedule</h2>
-                    <p>Choose daily, alternate-day, or weekly delivery based on your needs.</p>
-                </div>
-                <div class="card">
-                    <i class="fas fa-leaf"></i>
-                    <h2>Fresh & Healthy</h2>
-                    <p>We ensure high-quality milk and safe drinking water for your family.</p>
-                </div>
-                <div class="card">
-                    <i class="fas fa-mobile-alt"></i>
-                    <h2>Easy Management</h2>
-                    <p>Manage your subscription, pause deliveries, or update plans anytime.</p>
+<body class="font-sans antialiased">
+    <nav class="bg-blue-600 fixed top-0 w-full z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-3">
+                <a class="flex items-center space-x-2 text-white lg:ml-[5%]"  href="#">
+                    <img src="logo.png" class="w-16 h-16 rounded-full border-2 border-white" alt="Logo">
+                    <span class="font-bold text-2xl">Healthy Vendore</span>
+                </a>
+                <button class="lg:hidden text-white focus:outline-none" id="menu-btn">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>               
+                <div class="hidden lg:block lg:mr-[5%] ">
+                    <ul class="flex space-x-4 items-center  ">
+                        <li><a href="./index.html" class="text-blue bg-white text-blue-600 px-4 py-2 rounded-full">Home</a></li>
+                        <li><a href="#"
+                                class="text-white hover:bg-white hover:text-blue-600 px-4 py-2 rounded-full transition">Products</a>
+                        </li>
+                        <li><a href="./ABOUT US/about.html"
+                                class="text-white hover:bg-white hover:text-blue-600 px-4 py-2 rounded-full transition">About
+                                Us</a></li>
+                        <li><a href="./CONTACT US/contact.html"
+                                class="text-white hover:bg-white hover:text-blue-600 px-4 py-2 rounded-full transition">Contact</a>
+                        </li>
+                    </ul>
                 </div>
             </div>
-        </div>
-    </section>
-    <section>
-        <div class="quality">
-            <img src="img.png" alt="img">
-            <div class="content">
-                <h2>We Delivery The <br> Quality Water<br> And Milk</h2>
-                <p>
-                    We ensure the delivery of fresh milk and purified drinking<br> water with high quality and hygiene
-                    standards.
 
-                </p><br><br>
-                <p>
-                    Our products are carefully sourced, tested, and<br> delivered safely to maintain freshness and
-                    health
-                    forevery household.
-                </p>
-                <a href="">view More</a>
-            </div>
-
-        </div>
-    </section>
-
-    <section>
-        <div class="footer">
-            <div class="ff1">
-                <h2>Healthy Vendore</h2>
-                <p>Fresh Milk and Pure Water Delivered to Your Doorstep</p>
-                <div class="input">
-                    <input type="email" placeholder="Email Address" required>
-                    <button>&#8594;</button>
-                </div>
-            </div>
-            <div class="ff2">
-                <h2>Menu</h2>
-                <ul>
-                    <li><a href="#">Home</a></li>
-                    <li><a href="#">About</a></li>
-                    <li><a href="#">Services</a></li>
-                    <li><a href="#">Contact</a></li>
+           
+            <div class="hidden lg:hidden pb-4" id="mobile-menu">
+                <ul class="flex flex-col space-y-2">
+                    <li><a href="#" class="block text-white bg-white text-blue-600 px-4 py-2 rounded-full">Home</a></li>
+                    <li><a href="#"
+                            class="block text-white hover:bg-white hover:text-blue-600 px-4 py-2 rounded-full transition">Products</a>
+                    </li>
+                    <li><a href="#"
+                            class="block text-white hover:bg-white hover:text-blue-600 px-4 py-2 rounded-full transition">About
+                            Us</a></li>
+                    <li><a href="#"
+                            class="block text-white hover:bg-white hover:text-blue-600 px-4 py-2 rounded-full transition">Contact</a>
+                    </li>
                 </ul>
             </div>
-            <div class="ff3">
-                <h2>Support</h2>
-                <li> <i class="fas fa-phone"></i>
-                    <span>+91 98765 43210</span>
-                </li>
-                <li><i class="fas fa-envelope"></i>
-                    <span>support@healthyvendore.com</span>
-                </li>
-                <li> <i class="fas fa-map-marker-alt"></i>
-                    <span>Hyderabad, India</span>
-                </li>
+        </div>
+    </nav>
+
+   
+    <section class="bg-blue-600 text-white min-h-[500px] pt-20 mt-20">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 text-center lg:text-left py-12 lg:ml-[10%]">
+                    <span class="inline-block bg-blue-400 text-white px-3 py-1 rounded-lg text-sm mb-3">
+                        Water and Milk Subscription Service
+                    </span>
+                    <h1 class="text-3xl lg:text-4xl font-bold leading-tight">
+                        Fresh Milk and Pure Water <br> Delivered to Your Doorstep.
+                    </h1>
+                    <p class="mt-4 text-blue-100">
+                        Get fresh milk and pure drinking water delivered to your doorstep
+                        with easy and flexible subscription plans.
+                    </p>
+                    <a href="#"
+                        class="inline-block mt-6 bg-white text-blue-600 px-6 py-2 rounded-full font-semibold hover:bg-blue-400 hover:text-white hover:scale-105 transition-all duration-300 shadow-md hover:shadow-lg">
+                        Read More
+                    </a>
+                </div>
+                <div class="lg:w-1/2 text-center">
+                    <img src="image.png" class="inline-block max-h-[350px] w-auto" alt="Hero Image">
+                </div>
             </div>
         </div>
-        <div class="footer1">
-            <p>
-                © 2026 Healthy Vendore. All Rights Reserved.
+    </section>
+
+
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-2xl font-bold">Why <span class="border-b-4 border-blue-600 pb-1">Choose Us</span></h2>
+            <p class="mt-4 text-gray-600 max-w-2xl mx-auto">
+                Healthy Vendore aims to bring convenience to everyday life by promoting reliable
+                milk and water subscription delivery services.
             </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-10 ml-[5%] mr-[5%]">
+                <div class="shadow-lg p-6 rounded-lg hover:shadow-2xl  transition">
+                    <i class="fas fa-truck text-3xl text-blue-600"></i>
+                    <h5 class="text-lg font-semibold mt-3">Doorstep Delivery</h5>
+                    <p class="text-gray-600 text-sm">Fresh delivery to your home.</p>
+                </div>               
+                <div class="shadow-lg p-6 rounded-lg hover:shadow-xl transition">
+                    <i class="fas fa-clock text-3xl text-blue-600"></i>
+                    <h5 class="text-lg font-semibold mt-3">Flexible Schedule</h5>
+                    <p class="text-gray-600 text-sm">Choose delivery timing easily.</p>
+                </div>
+                <div class="shadow-lg p-6 rounded-lg hover:shadow-xl transition">
+                    <i class="fas fa-leaf text-3xl text-blue-600"></i>
+                    <h5 class="text-lg font-semibold mt-3">Fresh & Healthy</h5>
+                    <p class="text-gray-600 text-sm">High quality and safe products.</p>
+                </div>
+                <div class="shadow-lg p-6 rounded-lg hover:shadow-xl transition">
+                    <i class="fas fa-mobile-alt text-3xl text-blue-600"></i>
+                    <h5 class="text-lg font-semibold mt-3">Easy Management</h5>
+                    <p class="text-gray-600 text-sm">Manage subscription anytime.</p>
+                </div>
+            </div>
         </div>
     </section>
+
+
+    <section class="py-16  ">
+        <div class="container mx-auto px-4 ml-[5%] mr-[5%]">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2 text-center">
+                    <img src="WaterAndMilk.jpg" class="inline-block rounded-lg quality-img" alt="Water and Milk">
+                </div>
+                <div class="lg:w-1/2 text-center lg:text-left mr-[5%]">
+                    <h2 class="text-2xl lg:text-3xl font-bold">We Deliver The Quality Water And Milk</h2>
+                    <p class="mt-4 text-gray-600">
+                        We ensure the delivery of fresh milk and purified drinking water with high quality and hygiene
+                        standards.
+                    </p>
+                    <p class="mt-2 text-gray-600">
+                        Our products are carefully sourced and delivered safely.
+                    </p>
+                    <a href="#"
+                        class="inline-block mt-6 bg-blue-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-700 transition">
+                        View More
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="bg-blue-600 text-white pt-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Healthy Vendore</h4>
+                    <p class="text-blue-100">Fresh Milk and Pure Water Delivered to Your Doorstep</p>
+                    <div class="flex mt-4">
+                        <input type="email" placeholder="Email"
+                            class="flex-1 px-4 py-2 rounded-l-lg text-gray-800 focus:outline-none">
+                        <button
+                            class="bg-white text-blue-600 px-4 py-2 rounded-r-lg hover:bg-gray-100 transition">→</button>
+                    </div>
+                </div>
+                <div class="md:text-center">
+                    <h4 class="text-xl font-bold mb-4">Menu</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-blue-100 hover:text-white transition">Home</a></li>
+                        <li><a href="#" class="text-blue-100 hover:text-white transition">About</a></li>
+                        <li><a href="#" class="text-blue-100 hover:text-white transition">Services</a></li>
+                        <li><a href="#" class="text-blue-100 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Support</h4>
+                    <p class="text-blue-100"><i class="fas fa-phone me-2 w-5 inline-block"></i> +91 98765 43210</p>
+                    <p class="text-blue-100 mt-2"><i class="fas fa-envelope me-2 w-5 inline-block"></i>
+                        support@healthyvendore.com</p>
+                    <p class="text-blue-100 mt-2"><i class="fas fa-map-marker-alt me-2 w-5 inline-block"></i> Hyderabad,
+                        India</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center border-t border-blue-500 mt-12 py-4 text-blue-100">
+            © 2026 Healthy Vendore. All Rights Reserved.
+        </div>
+    </footer>
+
+
+    <script>
+        document.getElementById('menu-btn').addEventListener('click', function () {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+    </script>
+
 </body>
 
 </html>
