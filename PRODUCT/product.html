@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Milk & Water | Healthy Vendore</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="bg-white font-sans">
+    <!-- Navigation - same as about page -->
+    <nav class="bg-blue-600 fixed top-0 w-full z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-3">
+                <a class="flex items-center space-x-2 text-white lg:ml-[5%]" href="#">
+                    <img src="../logo.png" class="w-16 h-16 rounded-full border-2 border-white" alt="Logo" onerror="this.style.display='none'">
+                    <span class="font-bold text-2xl">Healthy Vendore</span>
+                </a>
+                <button class="lg:hidden text-white focus:outline-none" id="menu-btn">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+                <div class="hidden lg:block lg:mr-[5%]">
+                    <ul class="flex space-x-4 items-center">
+                        <li><a href="../index.html" class="text-white hover:bg-white hover:text-blue-600 px-4 py-2 rounded-full transition">Home</a></li>
+                        <li><a href="../PRODUCT/product.html" class="bg-white text-blue-600 px-4 py-2 rounded-full">Products</a></li>
+                        <li><a href="../ABOUT US/about.html" class="text-white hover:bg-white hover:text-blue-600 px-4 py-2 rounded-full transition">About Us</a></li>
+                        <li><a href="../CONTACT US/contact.html" class="text-white hover:bg-white hover:text-blue-600 px-4 py-2 rounded-full transition">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Mobile menu -->
+            <div class="hidden lg:hidden pb-4" id="mobile-menu">
+                <ul class="flex flex-col space-y-2">
+                    <li><a href="../index.html" class="block text-white hover:bg-white hover:text-blue-600 px-4 py-2 rounded-full transition">Home</a></li>
+                    <li><a href="../PRODUCT/product.html" class="block bg-white text-blue-600 px-4 py-2 rounded-full">Products</a></li>
+                    <li><a href="../ABOUT US/about.html" class="block text-white hover:bg-white hover:text-blue-600 px-4 py-2 rounded-full transition">About Us</a></li>
+                    <li><a href="../CONTACT US/contact.html" class="block text-white hover:bg-white hover:text-blue-600 px-4 py-2 rounded-full transition">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-blue-600 text-white min-h-[300px] pt-20 mt-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 text-center lg:mx-auto">
+                    <h1 class="text-3xl lg:text-4xl font-bold leading-tight">
+                        Our Products
+                    </h1>
+                    <p class="mt-4 text-blue-100">
+                        Discover the purity and freshness of our milk and water — delivered with care.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Info Section - Milk & Water (no buy options) -->
+    <section class="py-16 px-6 md:px-20">
+        <div class="text-center mb-12">
+            <p class="text-yellow-500 font-semibold mb-2">PREMIUM QUALITY</p>
+            <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
+                Fresh Milk & Pure Water
+            </h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">
+                Sourced directly from trusted farms and natural springs — pure, fresh, and wholesome.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-10 max-w-5xl mx-auto">
+            <!-- Milk Product Card - Information Only -->
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+                <div class="bg-gradient-to-br from-blue-100 to-blue-200 p-10 text-center">
+                    <i class="fas fa-jug fa-6x text-blue-600"></i>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="text-2xl font-bold text-blue-900">Fresh Whole Milk</h3>
+                        <span class="bg-green-100 text-green-700 text-xs px-3 py-1 rounded-full">Farm Fresh</span>
+                    </div>
+                    <p class="text-yellow-500 text-sm mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> 4.9 (245 reviews)</p>
+                    
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-blue-800 mb-2">Product Details</h4>
+                        <p class="text-gray-600 leading-relaxed">
+                            Our fresh whole milk is sourced from grass-fed cows raised on local farms. 
+                            It is rich, creamy, and packed with essential nutrients including calcium, 
+                            vitamin D, and high-quality protein. No preservatives, no additives — just 
+                            pure, natural milk delivered fresh every morning.
+                        </p>
+                    </div>
+
+                    <div class="border-t border-gray-100 pt-4 mb-4">
+                        <h4 class="font-semibold text-blue-800 mb-2">Key Features</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-gray-100 text-gray-600 text-sm px-3 py-1 rounded-full">High Calcium</span>
+                            <span class="bg-gray-100 text-gray-600 text-sm px-3 py-1 rounded-full">Vitamin D Enriched</span>
+                            <span class="bg-gray-100 text-gray-600 text-sm px-3 py-1 rounded-full">No Preservatives</span>
+                            <span class="bg-gray-100 text-gray-600 text-sm px-3 py-1 rounded-full">Grass-fed Cows</span>
+                            <span class="bg-gray-100 text-gray-600 text-sm px-3 py-1 rounded-full">3.5% Milk Fat</span>
+                            <span class="bg-gray-100 text-gray-600 text-sm px-3 py-1 rounded-full">Hygienically Packed</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-blue-50 rounded-xl p-4">
+                        <h4 class="font-semibold text-blue-800 mb-2"><i class="fas fa-leaf mr-2 text-green-500"></i>Nutritional Info (per 250ml)</h4>
+                        <div class="grid grid-cols-2 gap-2 text-sm">
+                            <span class="text-gray-600">Calories:</span>
+                            <span class="text-gray-800 font-medium">150 kcal</span>
+                            <span class="text-gray-600">Protein:</span>
+                            <span class="text-gray-800 font-medium">8g</span>
+                            <span class="text-gray-600">Calcium:</span>
+                            <span class="text-gray-800 font-medium">300mg</span>
+                            <span class="text-gray-600">Vitamin D:</span>
+                            <span class="text-gray-800 font-medium">2.5mcg</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Water Product Card - Information Only -->
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+                <div class="bg-gradient-to-br from-cyan-100 to-cyan-200 p-10 text-center">
+                    <i class="fas fa-water fa-6x text-cyan-600"></i>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="text-2xl font-bold text-blue-900">Alpine Pure Water</h3>
+                        <span class="bg-green-100 text-green-700 text-xs px-3 py-1 rounded-full">Natural Spring</span>
+                    </div>
+                    <p class="text-yellow-500 text-sm mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> 4.8 (312 reviews)</p>
+                    
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-blue-800 mb-2">Product Details</h4>
+                        <p class="text-gray-600 leading-relaxed">
+                            Our Alpine Pure Water is sourced from deep natural springs in the mountains, 
+                            naturally filtered through layers of mineral-rich rock. It offers a crisp, 
+                            refreshing taste with balanced pH and essential electrolytes for optimal 
+                            hydration. Perfect for daily drinking, cooking, and beverages.
+                        </p>
+                    </div>
+
+                    <div class="border-t border-gray-100 pt-4 mb-4">
+                        <h4 class="font-semibold text-blue-800 mb-2">Key Features</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-gray-100 text-gray-600 text-sm px-3 py-1 rounded-full">Natural Spring Source</span>
+                            <span class="bg-gray-100 text-gray-600 text-sm px-3 py-1 rounded-full">pH Balanced 7.5</span>
+                            <span class="bg-gray-100 text-gray-600 text-sm px-3 py-1 rounded-full">Essential Minerals</span>
+                            <span class="bg-gray-100 text-gray-600 text-sm px-3 py-1 rounded-full">BPA Free Bottles</span>
+                            <span class="bg-gray-100 text-gray-600 text-sm px-3 py-1 rounded-full">Zero Additives</span>
+                            <span class="bg-gray-100 text-gray-600 text-sm px-3 py-1 rounded-full">Eco-friendly</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-blue-50 rounded-xl p-4">
+                        <h4 class="font-semibold text-blue-800 mb-2"><i class="fas fa-flask mr-2 text-green-500"></i>Mineral Content (per litre)</h4>
+                        <div class="grid grid-cols-2 gap-2 text-sm">
+                            <span class="text-gray-600">Calcium:</span>
+                            <span class="text-gray-800 font-medium">24mg</span>
+                            <span class="text-gray-600">Magnesium:</span>
+                            <span class="text-gray-800 font-medium">12mg</span>
+                            <span class="text-gray-600">Potassium:</span>
+                            <span class="text-gray-800 font-medium">2mg</span>
+                            <span class="text-gray-600">Sodium:</span>
+                            <span class="text-gray-800 font-medium">8mg</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Table Section -->
+    <section class="py-16 px-6 md:px-20 bg-gray-50">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
+                Product Comparison
+            </h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">
+                Know more about what makes our milk and water the best choice for your family.
+            </p>
+        </div>
+        <div class="max-w-4xl mx-auto overflow-x-auto">
+            <table class="w-full bg-white rounded-2xl shadow-lg overflow-hidden">
+                <thead class="bg-blue-600 text-white">
+                    <tr>
+                        <th class="py-4 px-6 text-left">Feature</th>
+                        <th class="py-4 px-6 text-left">Fresh Whole Milk</th>
+                        <th class="py-4 px-6 text-left">Alpine Pure Water</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-gray-200">
+                    <tr class="hover:bg-gray-50">
+                        <td class="py-3 px-6 font-semibold text-gray-700">Source</td>
+                        <td class="py-3 px-6 text-gray-600">Local grass-fed dairy farms</td>
+                        <td class="py-3 px-6 text-gray-600">Natural mountain springs</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50">
+                        <td class="py-3 px-6 font-semibold text-gray-700">Processing</td>
+                        <td class="py-3 px-6 text-gray-600">Pasteurized, no homogenization</td>
+                        <td class="py-3 px-6 text-gray-600">Micro-filtered, UV treated</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50">
+                        <td class="py-3 px-6 font-semibold text-gray-700">Shelf Life</td>
+                        <td class="py-3 px-6 text-gray-600">3-4 days refrigerated</td>
+                        <td class="py-3 px-6 text-gray-600">6 months unopened</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50">
+                        <td class="py-3 px-6 font-semibold text-gray-700">Packaging</td>
+                        <td class="py-3 px-6 text-gray-600">Eco-friendly glass bottles / cartons</td>
+                        <td class="py-3 px-6 text-gray-600">BPA-free 1L & 2L bottles</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50">
+                        <td class="py-3 px-6 font-semibold text-gray-700">Certifications</td>
+                        <td class="py-3 px-6 text-gray-600">FSSAI, Organic Certified</td>
+                        <td class="py-3 px-6 text-gray-600">ISO 22000, FSSAI</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="py-16 px-6 md:px-20">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
+                Health Benefits
+            </h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">
+                Why our milk and water are essential for your daily wellness routine.
+            </p>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+            <div class="bg-white rounded-xl shadow-md p-6 border-l-4 border-blue-500">
+                <div class="flex items-center mb-3">
+                    <i class="fas fa-bone text-blue-600 text-2xl mr-3"></i>
+                    <h3 class="text-xl font-bold text-blue-900">Stronger Bones</h3>
+                </div>
+                <p class="text-gray-600">Rich in calcium and vitamin D, our milk helps build and maintain strong bones and teeth, reducing the risk of osteoporosis.</p>
+            </div>
+            <div class="bg-white rounded-xl shadow-md p-6 border-l-4 border-cyan-500">
+                <div class="flex items-center mb-3">
+                    <i class="fas fa-heartbeat text-cyan-600 text-2xl mr-3"></i>
+                    <h3 class="text-xl font-bold text-blue-900">Optimal Hydration</h3>
+                </div>
+                <p class="text-gray-600">Pure spring water with natural electrolytes keeps you hydrated, improves energy levels, and supports overall body function.</p>
+            </div>
+            <div class="bg-white rounded-xl shadow-md p-6 border-l-4 border-blue-500">
+                <div class="flex items-center mb-3">
+                    <i class="fas fa-dumbbell text-blue-600 text-2xl mr-3"></i>
+                    <h3 class="text-xl font-bold text-blue-900">Muscle Recovery</h3>
+                </div>
+                <p class="text-gray-600">High-quality protein in milk aids muscle repair and growth, making it perfect for post-workout recovery.</p>
+            </div>
+            <div class="bg-white rounded-xl shadow-md p-6 border-l-4 border-cyan-500">
+                <div class="flex items-center mb-3">
+                    <i class="fas fa-brain text-cyan-600 text-2xl mr-3"></i>
+                    <h3 class="text-xl font-bold text-blue-900">Mental Clarity</h3>
+                </div>
+                <p class="text-gray-600">Proper hydration with mineral-rich water improves focus, concentration, and cognitive function throughout the day.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-16 px-6 md:px-20 bg-blue-50">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
+                Why Choose Our Products
+            </h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">
+                Quality, purity, and freshness — delivered straight to your home.
+            </p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+            <div class="text-center p-6 bg-white rounded-xl shadow-md hover:shadow-xl transition">
+                <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-tint fa-2x text-blue-600"></i>
+                </div>
+                <h3 class="text-xl font-bold text-blue-900 mb-2">100% Pure</h3>
+                <p class="text-gray-600">No additives, no preservatives — just natural goodness.</p>
+            </div>
+            <div class="text-center p-6 bg-white rounded-xl shadow-md hover:shadow-xl transition">
+                <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-truck fa-2x text-blue-600"></i>
+                </div>
+                <h3 class="text-xl font-bold text-blue-900 mb-2">Fresh Delivery</h3>
+                <p class="text-gray-600">Delivered daily before 7 AM for maximum freshness.</p>
+            </div>
+            <div class="text-center p-6 bg-white rounded-xl shadow-md hover:shadow-xl transition">
+                <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-shield-alt fa-2x text-blue-600"></i>
+                </div>
+                <h3 class="text-xl font-bold text-blue-900 mb-2">Quality Assured</h3>
+                <p class="text-gray-600">Lab-tested and certified for safety and purity.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (same as about page) -->
+    <footer class="bg-blue-600 text-white pt-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Healthy Vendore</h4>
+                    <p class="text-blue-100">Fresh Milk and Pure Water Delivered to Your Doorstep</p>
+                    <div class="flex mt-4">
+                        <input type="email" placeholder="Email" class="flex-1 px-4 py-2 rounded-l-lg text-gray-800 focus:outline-none">
+                        <button class="bg-white text-blue-600 px-4 py-2 rounded-r-lg hover:bg-gray-100 transition">→</button>
+                    </div>
+                </div>
+                <div class="md:text-center">
+                    <h4 class="text-xl font-bold mb-4">Menu</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-blue-100 hover:text-white transition">Home</a></li>
+                        <li><a href="#" class="text-blue-100 hover:text-white transition">About</a></li>
+                        <li><a href="#" class="text-blue-100 hover:text-white transition">Services</a></li>
+                        <li><a href="#" class="text-blue-100 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Support</h4>
+                    <p class="text-blue-100"><i class="fas fa-phone me-2 w-5 inline-block"></i> +91 98765 43210</p>
+                    <p class="text-blue-100 mt-2"><i class="fas fa-envelope me-2 w-5 inline-block"></i> support@healthyvendore.com</p>
+                    <p class="text-blue-100 mt-2"><i class="fas fa-map-marker-alt me-2 w-5 inline-block"></i> Hyderabad, India</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center border-t border-blue-500 mt-12 py-4 text-blue-100">
+            © 2026 Healthy Vendore. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuBtn) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+    </script>
+</body>
+
+</html>
